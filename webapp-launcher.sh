@@ -3,7 +3,7 @@
 case "$1" in
     jellyfin)
         app='WebApp-Jellyfin'
-        desktop='WebApp-Jellyfin-flex'
+        desktop='WebApp-Jellyfin6766'
         ;;
     soundcloud)
         app='WebApp-Soundcloud'
@@ -21,7 +21,7 @@ if [ -n "$window" ]; then
     kdotool windowactivate "$window"
     kdotool windowstate --add FULLSCREEN "$window"
 else
-    gio launch /home/craig/.local/share/applications/"$desktop".desktop &
+    gio launch "/home/craig/.local/share/applications/$desktop.desktop" &
 
     for i in $(seq 1 20); do
         sleep 0.1
